@@ -25,7 +25,6 @@ The user is prompted with a form where their first name, last name, email addres
 1. **apply app colors to form**
 1. *eliminate dependency on 'validator' and write our own email validation check (validator is bloated) - this should be in /src/utils*
 1. *find another method of sending password to app server, so that password is secured during transmission*
-1. *add 'forgot password' functionality to allow a user to reset their password*
 
 ### **Sign In**
 
@@ -35,7 +34,7 @@ The user is prompted with a form requiring them to input their email address and
 1. **apply app colors to form**
 1. *eliminate dependency on 'validator' and write our own email validation check (validator is bloated) - this should be in /src/utils*
 1. *find another method of sending password to app server, so that password is secured during transmission*
-1. *revisit OAuth user authentication through Goodreads*
+1. *add 'forgot password' functionality to allow a user to reset their password*
 
 ### **Profile Page**
 
