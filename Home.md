@@ -21,7 +21,6 @@ The app starts on a Landing Page, where the user can either Sign Up for a new ac
 The user is prompted with a form where their first name, last name, email address and a password are required to establish an account. Once the user submits the form, the email address and password are passed to the app server to be encrypted & stored in the database. Once the new user is stored, the app sets the new user as the currently authenticated user and takes the user to their Profile Page.
 
 **To Do:**
-1. **flesh out the greeting at the top of the form**
 1. **apply app colors to form**
 1. *eliminate dependency on 'validator' and write our own email validation check (validator is bloated) - this should be in /src/utils*
 1. *find another method of sending password to app server, so that password is secured during transmission*
@@ -41,7 +40,6 @@ The user is prompted with a form requiring them to input their email address and
 The side bar on the Profile Page should show the user's Profile Information and have a button to allow them to edit that information. In the main section of the Profile page the user can see the clubs they currently are members of and they have the option of creating a new club. If the user chooses to create a new club, they are prompted with a form which requires them to enter a name for the club. Once the user submits this form, the user is assigned as both the administrator and a member of this new club and the club is stored to the database. Where the list of clubs is displayed, the user can click on a club to access the Club Page for that club.
 
 **To Do:**
-1. **Move page title 'Profile Page' out of side bar and to either the navbar or the main section**
 1. **apply app styling to the text displayed in the side bar to fill it out**
 1. **apply app colors and styling to the Profile Edit form**
 1. *On the Profile Edit form, add the ability for the user to set a photo or avatar to be associated with their account, and display it in the side bar*
@@ -71,7 +69,6 @@ The Create Meeting form knows the host (current logged in user) but needs to cap
 
 **To Do:**
 
-1. **Move page title 'Club Page' out of side bar and to either the navbar or the main section**
 1. **apply app styling to the text displayed in the side bar to fill it out**
 1. **add a 'send invitation' button to the top of the list of members, which is only shown if the user logged in is the club's administrator**
 1. **add a form & APIs to support the administrator generating an email to send to those they want to invite to join this club**
