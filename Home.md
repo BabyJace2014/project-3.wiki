@@ -53,7 +53,6 @@ The side bar on the Profile Page should show the user's Profile Information and 
 1. **display any upcoming events for any of the clubs a user is the member of, in the main section of the page - possibly in a table?**
 1. *find a better button style or image for Edit Profile button and Create Club button (use less text & more visual cues)*
 1. *On the Create Club form, add the definition of a basic schedule for meetings (like every other Thursday, last Wednesday of the month, etc. - see discussion at [bmoeskau/Extensible](https://github.com/bmoeskau/Extensible/blob/master/recurrence-overview.md)) - is there a prebuilt solution for this functionality?*
-1. **split up the club data model, so that books and events are separate documents, rather than arrays in club & build out the supporting APIs**
 
 ### **Club Page**
 
