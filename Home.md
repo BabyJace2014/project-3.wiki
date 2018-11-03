@@ -39,16 +39,20 @@ The user is prompted with a form requiring them to input their email address and
 
 The side bar on the Profile Page should show the user's Profile Information and have a button to allow them to edit that information. In the main section of the Profile page the user can see the clubs they currently are members of and they have the option of creating a new club. If the user chooses to create a new club, they are prompted with a form which requires them to enter a name for the club. Once the user submits this form, the user is assigned as both the administrator and a member of this new club and the club is stored to the database. Where the list of clubs is displayed, the user can click on a club to access the Club Page for that club.
 
-**To Do:**
+**To Do (Profile):**
 1. **apply app styling to the text displayed in the side bar to fill it out**
-1. **apply app colors and styling to the Profile Edit form**
-1. *On the Profile Edit form, add the ability for the user to set a photo or avatar to be associated with their account, and display it in the side bar*
-1. *On the Profile Edit form, add the ability for the user to change their password*
-1. *On the Profile Edit form, add the ability to select preferred genres, and display those in the side bar, if they exist*
 1. **find a larger, more creative way to display the clubs**
-1. **apply app colors and styling to the Create Club form**
 1. **display any upcoming events for any of the clubs a user is the member of, in the main section of the page - see Club details below - display should be the same, book cover/date/etc.**
 1. *find a better button style or image for Edit Profile button and Create Club button (use less text & more visual cues)*
+
+**To Do (Profile Edit Form):**
+1. **apply app colors and styling to the Profile Edit form**
+1. *add the ability for the user to set a photo or avatar to be associated with their account, and display it in the side bar*
+1. *add the ability for the user to change their password*
+1. *add the ability to select preferred genres, and display those in the side bar, if they exist*
+
+**To Do (Create Club Form):**
+1. **apply app colors and styling to the Create Club form**
 1. *On the Create Club form, add the definition of a basic schedule for meetings (like every other Thursday, last Wednesday of the month, etc. - see discussion at [bmoeskau/Extensible](https://github.com/bmoeskau/Extensible/blob/master/recurrence-overview.md)) - is there a prebuilt solution for this functionality?*
 
 ### **Club Page**
@@ -73,6 +77,7 @@ The Create Meeting form knows the host (current logged in user) but needs to cap
 1. **add a form & APIs to support the administrator generating an email to send to those they want to invite to join this club**
 1. **DETAILS NEED TO BE FLESHED OUT:  add supporting functionality for someone coming into the app from an invitation**
 1. **add the club events/history section to the main section of the page, with historical information & an add event button; first pass - cards of book covers w/ dates**
+1. **add the ability for the host of a meeting to click on the meeting they are hosting and edit the details**
 1. *generate 5 upcoming events based on the default schedule defined for this club.*
 1. **apply app colors & styling to the Create Meeting Form**
 1. *On the Create Meeting form, find a better date picker to select the date & time (some reviewed options: [click here](https://ourcodeworld.com/articles/read/535/top-10-best-open-source-reactjs-datepicker-components); material-ui-pickers: [click here](https://material-ui.com/demos/pickers/), includes date & time pickers; this has a really nice clock picker: [click here](https://react-md.mlaursen.com/components/pickers/time))*
