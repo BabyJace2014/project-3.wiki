@@ -47,7 +47,7 @@ The side bar on the Profile Page should show the user's Profile Information and 
 1. *On the Profile Edit form, add the ability to select preferred genres, and display those in the side bar, if they exist*
 1. **find a larger, more creative way to display the clubs**
 1. **apply app colors and styling to the Create Club form**
-1. **display any upcoming events for any of the clubs a user is the member of, in the main section of the page - possibly in a table?**
+1. **display any upcoming events for any of the clubs a user is the member of, in the main section of the page - see Club details below - display should be the same, book cover/date/etc.**
 1. *find a better button style or image for Edit Profile button and Create Club button (use less text & more visual cues)*
 1. *On the Create Club form, add the definition of a basic schedule for meetings (like every other Thursday, last Wednesday of the month, etc. - see discussion at [bmoeskau/Extensible](https://github.com/bmoeskau/Extensible/blob/master/recurrence-overview.md)) - is there a prebuilt solution for this functionality?*
 
