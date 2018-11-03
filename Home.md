@@ -45,7 +45,6 @@ The side bar on the Profile Page should show the user's Profile Information and 
 1. *On the Profile Edit form, add the ability for the user to set a photo or avatar to be associated with their account, and display it in the side bar*
 1. *On the Profile Edit form, add the ability for the user to change their password*
 1. *On the Profile Edit form, add the ability to select preferred genres, and display those in the side bar, if they exist*
-1. **move list of clubs that a user belongs to & the 'create club' button out of the side bar and to the bottom of the main section of the page**
 1. **find a larger, more creative way to display the clubs**
 1. **apply app colors and styling to the Create Club form**
 1. **display any upcoming events for any of the clubs a user is the member of, in the main section of the page - possibly in a table?**
