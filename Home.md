@@ -39,7 +39,7 @@ The user is prompted with a form requiring them to input their email address and
 
 The side bar on the Profile Page should show the user's Profile Information and have a button to allow them to edit that information. In the main section of the Profile page the user can see the clubs they currently are members of and they have the option of creating a new club. If the user chooses to create a new club, they are prompted with a form which requires them to enter a name for the club. Once the user submits this form, the user is assigned as both the administrator and a member of this new club and the club is stored to the database. Where the list of clubs is displayed, the user can click on a club to access the Club Page for that club.
 
-**To Do (Profile):**
+**To Do (Profile Page):**
 1. **apply app styling to the text displayed in the side bar to fill it out**
 1. **find a larger, more creative way to display the clubs**
 1. **display any upcoming events for any of the clubs a user is the member of, in the main section of the page - see Club details below - display should be the same, book cover/date/etc.**
@@ -70,15 +70,18 @@ At the top, would be a way to add a meeting. **MVP** would be the current 'Creat
 
 The Create Meeting form knows the host (current logged in user) but needs to capture the meeting date, time and location as well as give the host the ability to define the book selected for this meeting and send out a meeting notification to all members of the club.
 
-**To Do:**
+**To Do (Club Page):**
 
 1. **apply app styling to the text displayed in the side bar to fill it out**
-1. **add a 'send invitation' button to the top of the list of members, which is only shown if the user logged in is the club's administrator**
-1. **add a form & APIs to support the administrator generating an email to send to those they want to invite to join this club**
-1. **DETAILS NEED TO BE FLESHED OUT:  add supporting functionality for someone coming into the app from an invitation**
-1. **add the club events/history section to the main section of the page, with historical information & an add event button; first pass - cards of book covers w/ dates**
-1. **add the ability for the host of a meeting to click on the meeting they are hosting and edit the details**
-1. *generate 5 upcoming events based on the default schedule defined for this club.*
+1. **add functionality to send an invitation to someone to join this club:**
+- **add a 'send invitation' button to the top of the list of members, which is only shown if the user logged in is the club's administrator**
+- **add a form & APIs to support the administrator generating an email to send to those they want to invite to join this club**
+- **DETAILS NEED TO BE FLESHED OUT:  add supporting functionality for someone coming into the app from an invitation**
+1. **improve the club events/history section to the main section - events should be represented by the book - maybe cards of book covers w/ dates?**
+1. **add the ability for the host of a meeting to click on any upcoming meetings they are hosting and edit the details**
+1. *generate 5 upcoming events based on the default schedule defined for this club (see description above - blank book covers with default date?*
+
+**To Do (Create Meeting Form):**
 1. **apply app colors & styling to the Create Meeting Form**
 1. *On the Create Meeting form, find a better date picker to select the date & time (some reviewed options: [click here](https://ourcodeworld.com/articles/read/535/top-10-best-open-source-reactjs-datepicker-components); material-ui-pickers: [click here](https://material-ui.com/demos/pickers/), includes date & time pickers; this has a really nice clock picker: [click here](https://react-md.mlaursen.com/components/pickers/time))*
 1. *On the Create Meeting form, once the user picks a book title from the drop down list bring up a 2nd modal showing the book's details (number of ratings, average rating, synopsis) and give the user the ability to select that book or return to search ... or have the book selection area of the Create Meeting form separated from the definition of date/time/location and display the details directly on the Create Meeting form*
