@@ -80,8 +80,8 @@ The Create Meeting form knows the host (current logged in user) but needs to cap
 
 **To Do (Create Meeting Form):**
 1. **apply app colors & styling to the Create Meeting Form**
+1. **On the Create Meeting form, once the user picks a book title from the drop down list display the book cover, synopsis and average rating below the Book field**
 1. *On the Create Meeting form, find a better date picker to select the date & time (some reviewed options: [click here](https://ourcodeworld.com/articles/read/535/top-10-best-open-source-reactjs-datepicker-components); material-ui-pickers: [click here](https://material-ui.com/demos/pickers/), includes date & time pickers; this has a really nice clock picker: [click here](https://react-md.mlaursen.com/components/pickers/time))*
-1. *On the Create Meeting form, once the user picks a book title from the drop down list bring up a 2nd modal showing the book's details (number of ratings, average rating, synopsis) and give the user the ability to select that book or return to search ... or have the book selection area of the Create Meeting form separated from the definition of date/time/location and display the details directly on the Create Meeting form*
 
 **To Do (Send Invitation):**
 1. **add a 'send invitation' button to the top of the list of members, which is only shown if the user logged in is the club's administrator**
