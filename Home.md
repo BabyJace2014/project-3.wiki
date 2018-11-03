@@ -73,12 +73,12 @@ The Create Meeting form knows the host (current logged in user) but needs to cap
 **To Do (Club Page):**
 
 1. **apply app styling to the text displayed in the side bar to fill it out**
-1. **add functionality to send an invitation to someone to join this club:**
-- **add a 'send invitation' button to the top of the list of members, which is only shown if the user logged in is the club's administrator**
-- **add a form & APIs to support the administrator generating an email to send to those they want to invite to join this club**
-- **DETAILS NEED TO BE FLESHED OUT:  add supporting functionality for someone coming into the app from an invitation**
 1. **improve the club events/history section to the main section - events should be represented by the book - maybe cards of book covers w/ dates?**
 1. **add the ability for the host of a meeting to click on any upcoming meetings they are hosting and edit the details**
+1. **add functionality to send an invitation to someone to join this club:**
+- add a 'send invitation' button to the top of the list of members, which is only shown if the user logged in is the club's administrator
+- add a form & APIs to support the administrator generating an email to send to those they want to invite to join this club
+- DETAILS NEED TO BE FLESHED OUT:  add supporting functionality for someone coming into the app from an invitation
 1. *generate 5 upcoming events based on the default schedule defined for this club (see description above - blank book covers with default date?*
 
 **To Do (Create Meeting Form):**
