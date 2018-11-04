@@ -79,10 +79,11 @@ The Create Meeting form knows the host (current logged in user) but needs to cap
 1. **add functionality to send an invitation to someone to join this club (see Send Invitation below)**
 1. *generate 5 upcoming events based on the default schedule defined for this club (see description above - blank book covers with default date?*
 
-**To Do (Create Meeting Form):**
+**To Do (Meeting Detail Form):**
 1. **apply app colors & styling to the Create Meeting Form**
-1. **On the Create Meeting form, once the user picks a book title from the drop down list display the book cover, synopsis and average rating below the Book field - the API for this already exists - API.getBookDetails( book.gr_id )**
-1. *On the Create Meeting form, find a better date picker to select the date & time (some reviewed options: [click here](https://ourcodeworld.com/articles/read/535/top-10-best-open-source-reactjs-datepicker-components); material-ui-pickers: [click here](https://material-ui.com/demos/pickers/), includes date & time pickers; this has a really nice clock picker: [click here](https://react-md.mlaursen.com/components/pickers/time))*
+1. **once the user picks a book title from the drop down list display the book cover, synopsis and average rating below the Book field - the API for this already exists - API.getBookDetails( book.gr_id )**
+1. **add an interface for the host to be able to send meeting details to other members of the club (needs to be designed/detailed)**
+1. *find a better date picker to select the date & time (some reviewed options: [click here](https://ourcodeworld.com/articles/read/535/top-10-best-open-source-reactjs-datepicker-components); material-ui-pickers: [click here](https://material-ui.com/demos/pickers/), includes date & time pickers; this has a really nice clock picker: [click here](https://react-md.mlaursen.com/components/pickers/time))*
 
 **To Do (Send Invitation):**
 1. **add a 'send invitation' button to the top of the list of members, which is only shown if the user logged in is the club's administrator**
