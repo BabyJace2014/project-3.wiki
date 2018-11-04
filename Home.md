@@ -1,7 +1,7 @@
 # Bookwormz App
 
 ## General Overview
-The purpose of this app is to be a Book Club management tool, for people who are part of a book croup that meets in person to discuss their reading selections. Members of a Book Club created in this app can set schedules for upcoming meetings and invite other members to attend. They can see the reading history of the group and use the app to pull rating information from Goodreads.com to help them select a book for the meeting's discussion.
+The purpose of this app is to be a Book Club management tool, for people who are part of a book club that meets in person to discuss their reading selections. Members of a Book Club can set schedules for upcoming meetings and invite other members to attend. They can see the reading history of the group and use the app to pull rating information from Goodreads.com to help them select a book for the meeting's discussion.
 
 User accounts are authenticated via email address & password.
 
@@ -73,14 +73,15 @@ The Create Meeting form knows the host (current logged in user) but needs to cap
 **To Do (Club Page):**
 
 1. **apply app styling to the text displayed in the side bar to fill it out**
-1. **improve the club events/history section to the main section - events should be represented by the book - maybe cards of book covers w/ dates?**
-1. **add the ability for the host of a meeting to click on any upcoming meetings they are hosting and edit the details**
+1. **add the ability to send a message (email) to members - maybe checkboxes beside each name, along with a 'select all' option at the top and a 'send email' button?**
+1. **improve the club events/history section in the main section - events should be represented by the book - maybe cards of book covers w/ dates?**
+1. **add the ability for the host of a meeting to click on any upcoming meetings they are hosting and edit the details - this entails checking the meeting details and turning it into a link or providing a button if the host is logged in**
 1. **add functionality to send an invitation to someone to join this club (see Send Invitation below)**
 1. *generate 5 upcoming events based on the default schedule defined for this club (see description above - blank book covers with default date?*
 
 **To Do (Create Meeting Form):**
 1. **apply app colors & styling to the Create Meeting Form**
-1. **On the Create Meeting form, once the user picks a book title from the drop down list display the book cover, synopsis and average rating below the Book field**
+1. **On the Create Meeting form, once the user picks a book title from the drop down list display the book cover, synopsis and average rating below the Book field - the API for this already exists - API.getBookDetails( book.gr_id )**
 1. *On the Create Meeting form, find a better date picker to select the date & time (some reviewed options: [click here](https://ourcodeworld.com/articles/read/535/top-10-best-open-source-reactjs-datepicker-components); material-ui-pickers: [click here](https://material-ui.com/demos/pickers/), includes date & time pickers; this has a really nice clock picker: [click here](https://react-md.mlaursen.com/components/pickers/time))*
 
 **To Do (Send Invitation):**
